@@ -1,0 +1,117 @@
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.main{
+    flex-grow: 1;
+    padding: 20px;
+    background-color: lightgray;
+}
+
+/* css of navbar  */
+.navbar{
+    background-color: navy;
+    color: white;
+    width: 250px;
+}
+
+.header{
+    padding: 20px;
+    background-color: rgba(8, 8, 160, 0.596);
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.menu .selected{
+    background-color:  rgba(149, 149, 235, 0.308);
+    border-left: 3px solid white;
+}
+
+/* Header part */
+.mainHeader{
+    display: flex;
+    flex-direction: row;  /* by default row */
+    justify-content: space-between;
+
+}
+.mainHeader h3{
+    font-size: 28px;
+    color: black;
+}
+
+.mainHeader input{
+    height: 35px;
+    width: 300px;
+    border-radius: 20px;
+    border: 1px solid black;
+}
+
+/* Course part  */
+.courses{
+    display: flex;
+    justify-content: space-around;
+}
+
+.card{
+    background-color: white;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.card-top{
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    
+    border-top-right-radius: 10px;
+    
+}
+
+.a{
+    background-image: linear-gradient(to right, orange, green);
+}
+.b{
+    background-image: linear-gradient(to right, red, orange);
+}
+.c{
+    background-image: linear-gradient(to right, red, blue);
+}
+
+
+.card-bottom{
+    padding: 10px;
+    margin-top: 20px;
+
+}
+.bar{
+    height: 5px;
+    background-color: gray;
+    margin-bottom: 10px;
+}
+.fill{
+    width: 75%;
+    background-color: greenyellow;
+    height: 5px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+}
