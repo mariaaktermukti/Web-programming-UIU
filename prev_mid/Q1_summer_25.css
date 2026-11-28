@@ -1,0 +1,171 @@
+.container{
+    display:flex;
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+}
+body {
+    margin: 0;
+    background-color: #f0f3f5;
+    font-family: Arial, sans-serif;
+}
+
+.left{
+    display:flex;
+    flex-direction: column;
+    background-color: rgb(91, 91, 197);
+    width: 20%;
+    text-align:justify;
+    color: white;
+
+}
+.upper{
+    background-color: rgb(21, 21, 174);
+    text-align: center;
+}
+.side_dash{
+    background-color: rgb(42, 42, 90);
+    padding: 20px;
+    border-left: 2px solid white;
+}
+
+/* right side er dashboard */
+.right{
+    display:flex;
+    flex-direction:column;
+    width: 100%;
+    padding:20px;
+}
+.upper_dash{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.right .upper_dash .search {
+    border: 1px solid rgb(11, 1, 1);
+    border-radius: 20px;
+    height: 20px;
+    padding: 10px 15px;
+}  
+
+/* Middle dashbaord */
+.middle_dash{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.course_card{
+    display: flex;
+    flex-direction: column;
+    border:1px solid black;
+    border-radius:15px ;
+    background-color: #f0f3f5;
+    box-shadow:inset;
+}
+.course_name{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius:15px ;
+    padding: 15px;
+    background:linear-gradient(to right, orange, green);
+}
+ /*progress info*/
+.progress_info {
+    padding: 15px;
+}
+.progress_bar{
+    width: 100%;
+    height: 6px;
+    background-color: white;
+    border-radius: 10px;
+} 
+.progress {
+    width: 89%;
+    height: 5px;
+    background-color: green;
+    border-radius: 10px;
+} 
+
+/* info related */
+.info{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color:rgb(101, 100, 100);
+    margin-top: 10px;
+}
+
+/* LOWER DASHBOARD */
+.lower_dash{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    Padding:20px;
+}
+.routine_container{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.routine1{
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(95, 95, 216), rgb(126, 190, 126));
+}
+.routine2{
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(170, 25, 107), rgb(126, 190, 126));
+}
+.routine3{
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(218, 62, 62), orange);
+}
+.routine4{
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(95, 95, 216), rgb(126, 190, 126));
+}
+
+.routine5{
+    border:1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(216, 93, 163), rgb(126, 190, 126));
+}
+
+.routine_container .routine1 .ass{
+    border-radius: 35px;
+    width: 50%;
+    background-color: rgb(231, 201, 201);
+    padding:2px;
+}
+.routine_container .routine2 .ass{
+    border-radius: 35px;
+    width: 50%;
+    background-color: rgb(231, 201, 201);
+    padding:2px;
+}.routine_container .routine3 .ass{
+    border-radius: 35px;
+    width: 50%;
+    background-color: rgb(231, 201, 201);
+    padding:2px;
+}.routine_container .routine4 .ass{
+    border-radius: 35px;
+    width: 50%;
+    background-color: rgb(231, 201, 201);
+    padding:2px;
+}.routine_container .routine5 .ass{
+    border-radius: 35px;
+    width: 50%;
+    background-color: rgb(231, 201, 201);
+    padding:2px;
+}
