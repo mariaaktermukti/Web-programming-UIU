@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #cfeef3;
+  padding: 15px; 
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  background-color: #e9eff7;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.left {
+  display: flex;
+  flex-direction: column; 
+  justify-content: space-between;
+  width: 15%;
+  border-radius: 20px;
+  background-color: #0d3e86;
+  padding: 30px 20px;
+}
+
+.circle_logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left:60px;
+  color: #0d3e86;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.fouritems {
+  display: flex;
+  flex-direction: column; 
+  gap: 18px; 
+  color: white; 
+  font-size: 14px;
+  margin-left: 40px;
+  margin-bottom: 320px;
+
+}
+.twoitems{
+ display: flex;
+  flex-direction: column; 
+  gap: 18px; 
+  color: white; 
+  font-size: 14px;
+  margin-left: 40px;
+}
+.right {
+   display: flex;
+   flex-direction: column;
+   /* justify-content: space-between; */
+   width: 90%;
+   padding: 15px;
+}
+
+.searchbar{
+    display:flex;
+    flex-direction: row;
+    width: 100%;
+    border:1px solid rgba(0, 0, 0, 0.712);
+    border-radius: 30px;
+    height:50px;
+    margin-left: 10px;
+    padding-left: 15px;
+}
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.cat{
+    display: flex;
+    justify-content: space-between;
+
+}
+.title{
+    display: flex;
+    flex-direction: row;
+}
+.cat1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* border:1px solid black; */
+    height:100px;
+    width: 250px;
+    border-radius: 25px;
+    margin-left: 20px;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 150px;
+    background-color:#6b63ff ;
+    color:White;
+}
+
+.Files_title{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.files{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.file1{
+    display: flex;
+    flex-direction: column;
+    height:90px;
+    width: 140px;
+    /* border:1px solid black; */
+    border-radius: 15px;
+    align-items: center;
+    padding-top: 20px;
+    margin-left: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+.lowerpart{
+    margin-top: 30px;
+    margin-left: 15px;
+    display:flex;
+    flex-direction:row;
+}
+
+.L_Col{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    height:250px;
+    width: 40%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+}
+.storage{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.bellow{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    margin-bottom: 170px;
+    margin-left: 20px;
+    padding-top: 20px;
+}
+.bar-bg {
+  width: 90%;           
+  height: 8px;               
+  background-color: #dce4f2;
+  border-radius: 10px;       
+}
+.bar-fill {
+  width: 75%;               
+  height: 100%;            
+  background-color: #2c74db;
+  border-radius: 10px;
+  
+}
+
+.R_Col {
+  display: flex;
+  flex-direction: column;
+  width: 57%;
+  background-color: white; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+  margin-left: 20px;
+  padding: 20px;
+  gap: 15px;
+}
+
+.folders {
+  color: #0d3e86;
+}
+
+.threeitems {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;             
+}
+
+.folder-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center;
+  height: 38px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 0 15px;
+  font-size: 13px;
+  color: #0d3e86;
+}
+
+.add-more-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  width: 100%;
+  border: 1px dashed #888; 
+  border-radius: 10px;
+  font-size: 13px;
+  color: #555;
+}
