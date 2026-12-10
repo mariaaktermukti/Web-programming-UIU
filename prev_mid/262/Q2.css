@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d5dce4;
+    color: #1e293b;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #172e65;
+    color: white;
+    padding: 15px 40px;
+}
+
+.nav_links {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.active {
+    text-decoration: underline;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    width: 85%;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.header p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* 3 Cards */
+.cards_row {
+    display: flex;
+    gap: 20px;
+}
+
+.stat_card {
+    flex: 1;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+
+/* Bottom 2 Boxes */
+.bottom_row{
+    display:flex;
+    gap:25px;
+}
+
+.bigbox{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    background-color: white;
+    border-radius: 15px;
+    flex:1;
+    padding:25px;
+}
+.notices1{
+    flex:1;
+}
+.name{
+    flex:1;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.rightbox{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+    padding:25px;
+    border-radius: 15px;
+}
+
+.my_form{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.my_form input, .my_form select, .my_form textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.submit_button{
+    height:40px;
+    width:600px;
+    background-color: #2b3a6b;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* .my_form button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #2b3a6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}  */
+
+/* Footer */
+.footer {
+    background: #e2e8f0;
+    padding: 18px;
+    text-align: center;
+    font-size: 13px;
+}
