@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height:100%;
+    background-color: aliceblue;
+}
+.container{
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navmiddle{
+    display:flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-top: 20px;
+    gap:20px;
+    font-size: 15px;
+}
+.rightnav{
+    display:flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-top: 20px;
+    gap:10px;
+    margin-bottom: 20px;
+}
+.acc{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.profile{
+    background-color: #536FFE;
+    height:50px;
+    width: 50px;
+    border-radius: 50%;
+    padding-left: 15px;
+    padding-top: 15px;
+
+}
+.main{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+    gap:16px;
+    padding-left:20px;
+    background-color: rgb(169, 166, 166);
+}
+.title{
+    margin-top: 30px;
+    margin-left: 40px;
+
+}
+.middle{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap:16px;
+}
+.middleleft {
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap: 20px;
+    border: 1px solid white;
+    background-color: white;
+    flex: 2;
+    border-radius: 15px;
+    padding: 20px;
+    margin-left: 40px;
+}
+
+.progress-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1; 
+}
+
+.track {
+    height: 8px;
+    width: 100%; 
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 4px 0;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 5px;
+}
+.middleM{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    flex:1;
+}
+.task1{
+    background-color: white;
+    border-radius: 15px;
+    height: 90px;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.middleright{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    border:1px solid white;
+    background-color: aliceblue;
+    flex:1;
+    border-radius: 15px;
+    padding-top: 20px;
+    margin-right: 50px;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.low{
+    padding-top: 80px;
+}
+
+.threeitem{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    justify-content: space-between;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.card1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid white;
+    background-color: white;
+    flex: 2;
+    border-radius: 15px;
+    padding: 20px;
+
+}
+.btn{
+    width:60px;
+    background-color: #92a0e7;
+    color:blue;
+    border-radius: 10px;
+    border:none;
+}
